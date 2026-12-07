@@ -57,3 +57,11 @@
 - [東岳蛇山步道入口局部](https://2blog.ilc.edu.tw/daes501/2025/09/02/%E8%9B%87%E5%B1%B1%E6%AD%A5%E9%81%93/) · `public/images/nearby/dongyue-sheshan-trail.jpg`
 - [南澳鄉泰雅文化館外觀](https://api.taiwantravelmap.com/Google/image/PlaceImage/1631/202603300329211.jpg) · `public/images/nearby/nanao-atayal-cultural-museum.jpg`
 - [南澳生態教育館室內展示](https://yilan.forest.gov.tw/0000776?ca10=1) · `public/images/nearby/nanao-ecology-center.jpg`
+
+- [頂寮生態公園木棧道與濕地植被](https://travel.yilan.gov.tw/_api/content/images/attractions/10142/480x360_files635926816422774613.jpg) · `public/images/nearby/dingliao-wetland-park-view.jpg` · 宜蘭勁好玩
+
+- [利澤沙丘海岸清晨的潮水與日光](https://travel.yilan.gov.tw/_api/content/images/attractions/25988/480x360_attractions-image-g5xs80l9xug209xmm1ewva.jpg) · `public/images/nearby/lize-sand-dunes-view.jpg` · 宜蘭勁好玩
+
+- [中興文化創意園區舊廠房旁的水池](https://travel.yilan.gov.tw/_api/content/images/attractions/25007/480x360_attractions-image-awzqxpb-f0-z_dm96fcyag.jpg) · `public/images/nearby/chung-hsing-cultural-park-view.jpg` · 宜蘭勁好玩
+
+- [冬山河親水公園河道及園區空拍](https://travel.yilan.gov.tw/_api/content/images/attractions/23589/480x360_attractions-image-tib02qgusewyzfliarq8ra.jpg) · `public/images/nearby/dongshan-river-water-park-view.jpg` · 宜蘭勁好玩
