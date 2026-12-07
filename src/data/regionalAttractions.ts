@@ -1593,7 +1593,7 @@ export const regionalAttractions: NearbyAttraction[] = [
       "按原路返回入口，再依周邊景點的開放時間決定下一站。"
     ],
     "tips": "先查開館與最後入場時段；室內攝影依現場標示。",
-    "photo": "/images/nearby/renshan-botanical-garden.jpg",
+    "photo": "/images/nearby/renshan-botanical-garden-entrance.jpg",
     "photoAlt": "仁山植物園入口",
     "photoCaption": "仁山植物園入口｜★圖片來源：雅比斯國際創意策略股份有限公司提供",
     "source": "https://travel.yilan.gov.tw/zh-tw/attraction/390/",
