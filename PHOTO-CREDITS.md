@@ -48,3 +48,12 @@
 - [梅花湖風景區](https://travel.yilan.gov.tw/zh-tw/attraction/392/) · [從空中俯瞰梅花湖風景區](https://travel.yilan.gov.tw/_api/content/images/attractions/23678/1024x768_attractions-image-5hpqrwnhlemlquegudsz3a.jpg) · `public/images/nearby/meihua-lake.jpg`
 - [新寮瀑布步道](https://travel.yilan.gov.tw/zh-tw/attraction/393/) · [新寮瀑布](https://travel.yilan.gov.tw/_api/content/images/attractions/23690/1024x768_attractions-image-lukprdldp0wz88zrwqz53g.jpg) · `public/images/nearby/xinliao-waterfall-trail.jpg`
 - [東岳湧泉](https://travel.yilan.gov.tw/zh-tw/attraction/395/) · [火車行經東岳湧泉，形成一幅漂亮的畫面](https://travel.yilan.gov.tw/_api/content/images/attractions/23827/1024x768_attractions-image-jd7bfyqq5kutoboonrxglw.jpg) · `public/images/nearby/dongyue-spring.jpg`
+
+## 東澳至南澳聚落
+
+- [東澳車站站房與站名](https://www.laf.org.tw/edu-detail/490) · `public/images/nearby/dongao-station.jpg`
+- [南澳車站站房（2007 年）](https://commons.wikimedia.org/wiki/File:Nanao_Station.jpg) · `public/images/nearby/nanao-station.jpg`
+- [東岳伊柚部落眺望山坡](https://www.laf.org.tw/edu-detail/490) · `public/images/nearby/iyo-dongyue-village.jpg`
+- [東岳蛇山步道入口局部](https://2blog.ilc.edu.tw/daes501/2025/09/02/%E8%9B%87%E5%B1%B1%E6%AD%A5%E9%81%93/) · `public/images/nearby/dongyue-sheshan-trail.jpg`
+- [南澳鄉泰雅文化館外觀](https://api.taiwantravelmap.com/Google/image/PlaceImage/1631/202603300329211.jpg) · `public/images/nearby/nanao-atayal-cultural-museum.jpg`
+- [南澳生態教育館室內展示](https://yilan.forest.gov.tw/0000776?ca10=1) · `public/images/nearby/nanao-ecology-center.jpg`
