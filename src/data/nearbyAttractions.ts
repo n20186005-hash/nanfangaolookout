@@ -1,5 +1,35 @@
+import { regionalAttractions } from './regionalAttractions';
+
+export interface NearbyAttraction {
+  slug: string;
+  name: string;
+  subtitle: string;
+  intro: string;
+  character: string;
+  area: string;
+  mapQuery: string;
+  history: string;
+  management: string;
+  architecture: string;
+  observations: readonly string[];
+  route: readonly string[];
+  tips: string;
+  photo: string;
+  photoAlt: string;
+  photoCaption: string;
+  source: string;
+  source2?: string;
+  group: string;
+  placeId?: string;
+  rating?: string;
+  advice?: string;
+  duration?: string;
+  detail?: { hours: string; price: string; access: string; photo: string; stay: string; rating?: string };
+  faq?: readonly (readonly [string, string])[];
+}
+
 /** 可逐一查核的南方澳景點資料；不把觀景台座標套用到其他地點。 */
-export const nearbyAttractions = [
+export const existingAttractions = [
   {
     slug: 'neipi-beach', name: '內埤海灣（情人灣）', subtitle: '從高處俯瞰海灣，再沿弧形海岸聽浪',
     intro: '內埤海灣位於南方澳東側，山坡環抱著弧形的礫石與細沙混合海岸。從觀景台看完港灣後，下山來此觀察海岸地形與浪線，是兩種完全不同的南方澳視角。',
@@ -82,3 +112,31 @@ export const nearbyAttractions = [
     source: 'https://travel.yilan.gov.tw/zh-tw/attraction/1/',
   },
 ] as const;
+
+const existingMapDetails: Record<string, { placeId?: string; rating?: string }> = {
+  "suao-cold-spring": {
+    "placeId": "ChIJl46E4DXoZzQRguSwNiYmEyM",
+    "rating": "3.8"
+  },
+  "tofu-cape": {
+    "placeId": "ChIJtUP3qTXoZzQRH9XGPtgr2j0",
+    "rating": "4.3"
+  },
+  "nantian-temple": {
+    "placeId": "ChIJe25Z_9DpZzQRufu6ObPF-14",
+    "rating": "4.6"
+  },
+  "neipi-beach": {
+    "placeId": "ChIJmdhowNnpZzQR-TP-weGF6bk",
+    "rating": "4.4"
+  },
+  "nanfangao-bridge": {
+    "placeId": "ChIJeQaFZwDpZzQRwONHD5RHRIo",
+    "rating": "4.8"
+  }
+};
+
+export const nearbyAttractions: NearbyAttraction[] = [
+  ...existingAttractions.map((spot) => ({ ...spot, group: spot.slug === 'suao-cold-spring' ? '蘇澳鎮區與溪谷' : '南方澳港區', ...existingMapDetails[spot.slug] })),
+  ...regionalAttractions,
+];

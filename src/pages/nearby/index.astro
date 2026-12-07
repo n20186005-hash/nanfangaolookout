@@ -2,6 +2,7 @@
 import SubpageLayout from '../../layouts/SubpageLayout.astro';
 import FAQ from '../../components/FAQ.astro';
 import Icon from '../../components/Icon.astro';
+import { regionalAttractions } from '../../data/regionalAttractions';
 import { nearbyFaqs } from '../../data/faqs';
 import { SITE_URL, withSiteName } from '../../data/site';
 import { buildFaq } from '../../lib/schema';
@@ -18,6 +19,8 @@ const spots = [
   { icon: 'info', name: '蘇澳冷泉公園', distance: '蘇澳市區', text: '夏天可與觀景台、漁港串成一日路線；開放與收費請以現場公告為準。', href: '/nearby/suao-cold-spring/' },
   { icon: 'ship', name: '南方澳漁港', distance: '港邊街區', text: '漁船、港灣街市與在地討海文化的生活現場。', href: '/nearby/nanfangao-harbor/' },
 ] as const;
+
+const groups = Object.groupBy(regionalAttractions, (spot) => spot.group);
 
 const foodTypes = [
   { icon: 'ship', title: '當季海鮮', text: '依當日漁獲選擇，是南方澳漁港最直接的一餐。' },
@@ -64,7 +67,7 @@ const crumbs = [
     <div class="container-site">
       <div class="reveal max-w-3xl">
         <p class="section-kicker text-xs font-semibold text-dawn-600">周邊景點</p>
-        <h2 class="mt-4 text-balance text-3xl font-semibold tracking-[-0.03em] text-ocean-950 sm:text-4xl">下山後，走訪這六個地方。</h2>
+        <h2 class="mt-4 text-balance text-3xl font-semibold tracking-[-0.03em] text-ocean-950 sm:text-4xl">從觀景台下山的六個順遊景點</h2>
         <p class="mt-5 leading-8 text-ocean-800/72">距離與車程會受路況影響，僅供安排順序參考。</p>
       </div>
 
@@ -81,6 +84,23 @@ const crumbs = [
       </div>
     </div>
   </section>
+
+  <section class="border-t border-ocean-100 py-16"><div class="container-site">
+    <h2 class="text-3xl font-semibold text-ocean-950">依地區探索更多景點</h2>
+    {Object.entries(groups).map(([group, attractions]) => (
+      <div class="mt-10">
+        <h3 class="text-xl font-semibold text-ocean-950">{group}</h3>
+        <ul class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {attractions?.map((spot) => (
+            <li><a class="block h-full rounded-[1.7rem] border border-ocean-100 bg-white p-6 hover:border-ocean-300" href={`/nearby/${spot.slug}/`}>
+              <span class="text-lg font-semibold text-ocean-950">{spot.name}</span>
+              <span class="mt-2 block text-sm leading-7 text-ocean-800/75">{spot.subtitle}</span>
+            </a></li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div></section>
 
   <section class="bg-ocean-50 py-16 sm:py-20">
     <div class="container-site grid gap-10 lg:grid-cols-[1fr_1fr] lg:items-center">
